@@ -8,7 +8,8 @@
 
 <p align="center">
   <strong>Cross-Platform PS5 &amp; PS4 Package Companion</strong><br />
-  Unified catalog browser, Workshop format converter &amp; fake <code>.pkg</code> builder, multi-PS5 console &amp; payload manager, WebKit Autoloader host, and remote PS5 File Manager.
+  Unified catalog browser, Workshop format converter &amp; fake <code>.pkg</code> builder, multi-PS5 console &amp; payload manager, WebKit Autoloader host, and remote PS5 File Manager.<br />
+  <sub>Developed &amp; published by <a href="https://enyutech.com"><strong>Enyutech LLC</strong></a></sub>
 </p>
 
 <p align="center">
